@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://t.me/samandarhodiev"><img src="https://img.shields.io/badge/Telegram-0b1224?style=for-the-badge&logo=telegram&logoColor=38bdf8" alt="Telegram"/></a>
-  <a href="https://dev.to/samandarhodiev"><img src="https://img.shields.io/badge/dev.to-0b1224?style=for-the-badge&logo=devdotto&logoColor=38bdf8" alt="dev.to"/></a>
+  <a href="https://www.linkedin.com/in/samandar-hodiev/"><img src="https://img.shields.io/badge/LinkedIn-0b1224?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"/></a>
 </p>
 
 <br/>
